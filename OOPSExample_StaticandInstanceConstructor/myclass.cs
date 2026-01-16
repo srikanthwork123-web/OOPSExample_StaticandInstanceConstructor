@@ -9,16 +9,16 @@ namespace OOPSExample_StaticandInstanceConstructor
     internal class myclass
     {
         //instance varibles
-        int a;//non static variable
+        int a;//non static variable 
         static int b;//static variable
         public myclass()//normal constructor or instance constructor
         {//instance constructor is used to assign the data to non static variables
-            a = 10;
+            a = 10;//assign the data to non static variables in normal constructor
             Console.WriteLine("instnace constructor is calling");
         }
         static myclass()//static constructor
         {//static constructor is used to assign the data to static varibales.
-            b = 10;
+            b = 10;//here assign the data to static variable.
             Console.WriteLine("static constructor is calling");
         }
         public void display()
